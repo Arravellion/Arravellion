@@ -34,14 +34,16 @@ jobs:
           card: stats
           options: "username=VFadhila97&${{ env.COLORS }}&show_icons=true&hide_rank=true&card_width=450&custom_title=SYS%20%2F%2F%20STATS"
           path: assets/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.STATS_GITHUB_TOKEN }}
+          fail_on_error: true
       - name: Language breakdown
         uses: stats-organization/github-readme-stats-action@v1
         with:
           card: top-langs
           options: "username=VFadhila97&${{ env.COLORS }}&layout=compact&langs_count=8&card_width=450&custom_title=CODE%20%2F%2F%20LANGUAGES"
           path: assets/languages.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.STATS_GITHUB_TOKEN }}
+          fail_on_error: true
       - name: Publish refreshed cards
         run: |
           for file in assets/{stats,languages,snake}.svg; do
