@@ -1,222 +1,45 @@
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,65:111C29,100:16334A&height=210&text=VF&fontSize=110&fontColor=58C4FF&fontAlignY=42&desc=V%20A%20R%20R%20E%20L%20%20%2F%2F%20%20F%20A%20D%20H%20I%20L%20A&descSize=18&descAlignY=78&descColor=E6EDF3&animation=fadeIn" alt="VF — Varrel Fadhila"/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:58C4FF,80:58C4FF,100:FFDE00&height=4" alt=""/>
-
-<br><br>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2500&pause=1800&color=58C4FF&center=true&vCenter=true&width=480&lines=%3E+INITIALIZING+VF-97...;%3E+SYSTEM+ONLINE.;%3E+FRONTEND+DEVELOPMENT;%3E+DESIGNING+DIGITAL+EXPERIENCES." alt="VF-97 System Online"/>
-
-<br>
-
-![Operator](https://img.shields.io/badge/OPERATOR-VF--97-58C4FF?style=flat-square&labelColor=161B22)
-![Status](https://img.shields.io/badge/SYSTEM-ONLINE-FFDE00?style=flat-square&labelColor=161B22)
-![Region](https://img.shields.io/badge/REGION-INDONESIA-58C4FF?style=flat-square&labelColor=161B22)
-
-<br>
-
-<sub>INFORMATION SYSTEMS STUDENT  ／  FRONTEND ENTHUSIAST</sub>
-
-<br><br>
-
-[PROFILE](#profile)　／　[PROJECTS](#projects)　／　[STACK](#stack)　／　[STATS](#statistics)　／　[CONNECT](#connect)
-
-</div>
-
-<br>
-
-<a id="profile"></a>
-
-## 🔹 01 ／ OPERATOR PROFILE
-
-<img align="right" width="105" src="https://avatars.githubusercontent.com/u/334410505?v=4" alt="Varrel Fadhila"/>
-
-**Varrel Fadhila** `@VFadhila97`
-
-Mahasiswa Sistem Informasi di Universitas Lampung dengan ketertarikan pada **Frontend Development**, desain antarmuka, dan pengembangan aplikasi berbasis database.
-
-Saya menikmati proses mengubah ide menjadi antarmuka yang intuitif, minimalis, dan fungsional.
-
-<br>
-
-| `PARAMETER` | `INFORMATION` |
-| :--- | :--- |
-| Codename | VF-97 |
-| Affiliation | Universitas Lampung |
-| Division | Information Systems |
-| Focus | Frontend Development |
-| Exploring | Full-Stack Web Development |
-| Availability | 🟨 Open to Collaboration |
-
-<br>
-
-> **◈ CURRENT OBJECTIVE**
->
-> Membangun pengalaman digital yang nyaman digunakan melalui desain yang sederhana dan implementasi yang terstruktur.
-
-<br>
-
----
-
-<a id="projects"></a>
-
-## 🔹 02 ／ PROJECT ARCHIVE
-
-### [KopiNara POS ↗](https://github.com/VFadhila97/sistem_basis_data_kopinara-main)
-
-<sub>🟨 VF–001　／　WEB APPLICATION</sub>
-
-Sistem kasir dan manajemen inventaris kedai kopi dengan pengurangan stok otomatis berdasarkan resep dan pencatatan transaksi.
-
-![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=58C4FF)
-![Flask](https://img.shields.io/badge/Flask-161B22?style=flat-square&logo=flask&logoColor=58C4FF)
-![MySQL](https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=58C4FF)
-
----
-
-### [SiLaundry Desktop ↗](https://github.com/VFadhila97/silaundry-desktop-app)
-
-<sub>🔹 VF–002　／　DESKTOP APPLICATION</sub>
-
-Aplikasi pengelolaan laundry kiloan dengan kalkulasi biaya otomatis, pencarian transaksi, dan pemantauan status pesanan.
-
-![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=58C4FF)
-![Tkinter](https://img.shields.io/badge/Tkinter-161B22?style=flat-square&logo=python&logoColor=58C4FF)
-![CSV](https://img.shields.io/badge/CSV-161B22?style=flat-square)
-
----
-
-### [AsetKita ↗](https://github.com/VFadhila97/AsetKita)
-
-<sub>🔹 VF–003　／　ASSET MANAGEMENT</sub>
-
-Aplikasi manajemen aset UMKM untuk pendataan, klasifikasi, dan pemantauan kondisi aset berbasis pemrograman berorientasi objek.
-
-![Java](https://img.shields.io/badge/Java-161B22?style=flat-square&logo=openjdk&logoColor=58C4FF)
-![JavaFX](https://img.shields.io/badge/JavaFX-161B22?style=flat-square&logo=openjdk&logoColor=58C4FF)
-![OOP](https://img.shields.io/badge/OOP-161B22?style=flat-square)
-
-<br>
-
-<div align="right">
-
-[![Repositories](https://img.shields.io/badge/EXPLORE_REPOSITORIES_%E2%86%97-58C4FF?style=for-the-badge&logo=github&logoColor=0D1117)](https://github.com/VFadhila97?tab=repositories)
-
-</div>
-
----
-
-<a id="stack"></a>
-
-## 🔹 03 ／ TECHNOLOGY STACK
-
-<sub>01 ／ LANGUAGES</sub>
-
-<br>
-
-![Python](https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=58C4FF)
-![Java](https://img.shields.io/badge/Java-161B22?style=for-the-badge&logo=openjdk&logoColor=58C4FF)
-![HTML5](https://img.shields.io/badge/HTML5-161B22?style=for-the-badge&logo=html5&logoColor=58C4FF)
-
-<br>
-
-<sub>02 ／ FRAMEWORKS & INTERFACES</sub>
-
-<br>
-
-![Flask](https://img.shields.io/badge/Flask-161B22?style=for-the-badge&logo=flask&logoColor=58C4FF)
-![Tkinter](https://img.shields.io/badge/Tkinter-161B22?style=for-the-badge&logo=python&logoColor=58C4FF)
-![JavaFX](https://img.shields.io/badge/JavaFX-161B22?style=for-the-badge&logo=openjdk&logoColor=58C4FF)
-
-<br>
-
-<sub>03 ／ DATABASE & TOOLS</sub>
-
-<br>
-
-![MySQL](https://img.shields.io/badge/MySQL-161B22?style=for-the-badge&logo=mysql&logoColor=58C4FF)
-![GitHub](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=58C4FF)
-![VSCode](https://img.shields.io/badge/VS_CODE-161B22?style=for-the-badge&logoColor=58C4FF)
-
-<br>
-
----
-
-<a id="statistics"></a>
-
-## 🔹 04 ／ SYSTEM ANALYTICS
+[![VFadhila97 // OPERATOR PROFILE · Varrel Fadhila · Frontend · Sistem Informasi Unila](assets/operator.svg)](https://github.com/VFadhila97)
 
 <div align="center">
 
-<sub>PERFORMANCE METRICS　／　LANGUAGE DISTRIBUTION</sub>
-
-<br><br>
-
-<a href="https://github.com/VFadhila97">
-  <img height="165" align="center" src="https://github-stats-extended.vercel.app/api?username=VFadhila97&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58C4FF&text_color=C9D1D9&icon_color=58C4FF&ring_color=FFDE00&border_radius=8&custom_title=GitHub%20Stats" alt="GitHub Stats"/>
-</a>
-<a href="https://github.com/VFadhila97?tab=repositories">
-  <img height="165" align="center" src="https://github-stats-extended.vercel.app/api/top-langs/?username=VFadhila97&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=58C4FF&text_color=C9D1D9&border_radius=8&custom_title=Most%20Used%20Languages" alt="Most Used Languages"/>
-</a>
-
-<br><br><br>
-
-<sub>CONTRIBUTION STREAK　／　ACTIVITY RECORD</sub>
-
-<br><br>
-
-<img width="85%" src="https://streak-stats.demolab.com?user=VFadhila97&hide_border=true&border_radius=8&background=0D1117&ring=58C4FF&fire=FFDE00&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=58C4FF&sideLabels=58C4FF&dates=8B949E&stroke=21262D" alt="GitHub Streak"/>
+[![Misi aktif · Profil GitHub VF-97](https://img.shields.io/badge/MISSION-PROFIL_GITHUB_VF--97-F2C200?style=flat-square&labelColor=141619)](https://github.com/VFadhila97/VFadhila97)
+[![Status workflow profil](https://img.shields.io/github/actions/workflow/status/VFadhila97/VFadhila97/profile.yml?style=flat-square&label=SYS&labelColor=141619&color=00C8FF)](https://github.com/VFadhila97/VFadhila97/actions/workflows/profile.yml)
+[![Pengikut GitHub](https://img.shields.io/github/followers/VFadhila97?style=flat-square&label=FOLLOWERS&labelColor=141619&color=00C8FF)](https://github.com/VFadhila97?tab=followers)
 
 </div>
 
-<br>
-
----
-
-## 🟨 05 ／ CONTRIBUTION MATRIX
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2500&pause=2500&color=FFDE00&center=true&vCenter=true&width=420&lines=%3E+SCANNING+CONTRIBUTION+MATRIX...;%3E+DATA+STREAM+ACTIVE." alt="Contribution Matrix"/>
+<details>
+<summary><strong>PRTS //</strong> <code>01 · TECH STACK</code></summary>
 
 <br>
 
-<img width="100%" src="https://raw.githubusercontent.com/VFadhila97/VFadhila97/output/github-snake.svg" alt="Animated GitHub Contribution Snake"/>
+![HTML5](https://img.shields.io/badge/HTML5-141619?style=flat-square&logo=html5&logoColor=F2C200)
+![Flask](https://img.shields.io/badge/Flask-141619?style=flat-square&logo=flask&logoColor=00C8FF)
+![MySQL](https://img.shields.io/badge/MySQL-141619?style=flat-square&logo=mysql&logoColor=00C8FF)
+![Python](https://img.shields.io/badge/Python-141619?style=flat-square&logo=python&logoColor=F2C200)
+![Tkinter](https://img.shields.io/badge/Tkinter-141619?style=flat-square&logo=python&logoColor=00C8FF)
+![Java](https://img.shields.io/badge/Java-141619?style=flat-square&logo=openjdk&logoColor=F2C200)
+![JavaFX](https://img.shields.io/badge/JavaFX-141619?style=flat-square&logo=openjdk&logoColor=00C8FF)
 
-<br>
+</details>
+<details>
+<summary><strong>PRTS //</strong> <code>02 · PROJECT ARCHIVE</code></summary>
 
-<sub>🔹 CONTRIBUTION NODES　　　🟨 ACTIVE OPERATOR</sub>
+- `WEB //` [KopiNara POS](https://github.com/VFadhila97/sistem_basis_data_kopinara-main) · Kasir dan stok otomatis berdasarkan resep.
+- `GUI //` [SiLaundry](https://github.com/VFadhila97/silaundry-desktop-app) · Hitung biaya dan lacak pesanan laundry.
+- `OOP //` [AsetKita](https://github.com/VFadhila97/AsetKita) · Kelola inventaris aset UMKM.
 
-</div>
+</details>
 
-<br>
+### `03 //` GitHub telemetry
 
----
+<p align="center">
+  <a href="https://github.com/VFadhila97?tab=overview"><img width="49%" src="assets/stats.svg" alt="Statistik GitHub VFadhila97"></a>
+  <a href="https://github.com/VFadhila97?tab=repositories"><img width="49%" src="assets/languages.svg" alt="Bahasa utama di repositori publik"></a>
+  <br>
+  <a href="https://github.com/VFadhila97?tab=overview"><img width="495" src="https://streak-stats.demolab.com/?user=VFadhila97&amp;background=141619&amp;border=2B3038&amp;hide_border=false&amp;border_radius=0&amp;ring=F2C200&amp;fire=F2C200&amp;currStreakNum=EAECEF&amp;sideNums=EAECEF&amp;currStreakLabel=F2C200&amp;sideLabels=00C8FF&amp;dates=C4CAD1&amp;stroke=2B3038" alt="Kontribusi total, streak saat ini, dan rekor streak"></a>
+</p>
 
-<a id="connect"></a>
+### `04 //` Contribution grid
 
-## 🔹 06 ／ COMMUNICATION LINK
-
-<div align="center">
-
-Terbuka untuk diskusi, eksplorasi teknologi, dan kolaborasi proyek.
-
-<br>
-
-[![GitHub](https://img.shields.io/badge/GITHUB-VFadhila97-58C4FF?style=for-the-badge&logo=github&logoColor=58C4FF&labelColor=161B22)](https://github.com/VFadhila97)
-[![Contact](https://img.shields.io/badge/CONNECT-%E2%86%97-FFDE00?style=for-the-badge&logo=github&logoColor=FFDE00&labelColor=161B22)](https://github.com/VFadhila97/VFadhila97/issues)
-
-<br><br>
-
-### 𝙑𝙁 ／ 97
-
-<sub>PRECISION IN DESIGN　／　PURPOSE IN CODE</sub>
-
-<br><br>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:58C4FF,80:58C4FF,100:FFDE00&height=4" alt=""/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=65&text=%2F%2F%20END%20OF%20TRANSMISSION&fontColor=58C4FF&fontSize=13&fontAlignY=52&animation=fadeIn&section=footer" alt="End of Transmission"/>
-
-</div>
+[![Snake menyusuri kalender kontribusi VFadhila97](assets/snake.svg)](https://github.com/VFadhila97?tab=overview#js-contribution-activity)
