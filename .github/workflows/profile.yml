@@ -1,0 +1,56 @@
+name: VF-97 telemetry
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 17 * * *'
+  push:
+    branches: [main]
+    paths: [README.md, .github/workflows/profile.yml, assets/operator.svg]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: vf97-profile
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      COLORS: bg_color=141619&title_color=F2C200&text_color=EAECEF&icon_color=00C8FF&border_color=2B3038&hide_border=false&border_radius=0
+    steps:
+      - uses: actions/checkout@v4
+      - name: Contribution grid
+        uses: Platane/snk@v3
+        with:
+          github_user_name: VFadhila97
+          outputs: |
+            assets/snake.svg?color_snake=#F2C200&color_dots=#2B3038,#17617A,#00C8FF,#91DCEB,#F2C200
+      - name: Operator stats
+        uses: stats-organization/github-readme-stats-action@v1
+        with:
+          card: stats
+          options: "username=VFadhila97&${{ env.COLORS }}&show_icons=true&hide_rank=true&card_width=450&custom_title=SYS%20%2F%2F%20STATS"
+          path: assets/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Language breakdown
+        uses: stats-organization/github-readme-stats-action@v1
+        with:
+          card: top-langs
+          options: "username=VFadhila97&${{ env.COLORS }}&layout=compact&langs_count=8&card_width=450&custom_title=CODE%20%2F%2F%20LANGUAGES"
+          path: assets/languages.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Publish refreshed cards
+        run: |
+          for file in assets/{stats,languages,snake}.svg; do
+            grep -q '<svg' "$file"
+            if grep -qi 'something went wrong' "$file"; then exit 1; fi
+          done
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/{stats,languages,snake}.svg
+          git diff --cached --quiet && exit 0
+          git commit -m 'Refresh VF-97 telemetry'
+          git push
