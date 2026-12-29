@@ -18,41 +18,91 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     timeout-minutes: 15
-    env:
-      COLORS: bg_color=141619&title_color=F2C200&text_color=EAECEF&icon_color=00C8FF&border_color=2B3038&hide_border=false&border_radius=0
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
       - name: Contribution grid
         uses: Platane/snk@v3
         with:
           github_user_name: VFadhila97
           outputs: |
             assets/snake.svg?color_snake=#F2C200&color_dots=#2B3038,#17617A,#00C8FF,#91DCEB,#F2C200
-      - name: Operator stats
-        uses: stats-organization/github-readme-stats-action@v1
-        with:
-          card: stats
-          options: "username=VFadhila97&${{ env.COLORS }}&show_icons=true&hide_rank=true&card_width=450&custom_title=SYS%20%2F%2F%20STATS"
-          path: assets/stats.svg
-          token: ${{ secrets.STATS_GITHUB_TOKEN }}
-          fail_on_error: true
-      - name: Language breakdown
-        uses: stats-organization/github-readme-stats-action@v1
-        with:
-          card: top-langs
-          options: "username=VFadhila97&${{ env.COLORS }}&layout=compact&langs_count=8&card_width=450&custom_title=CODE%20%2F%2F%20LANGUAGES"
-          path: assets/languages.svg
-          token: ${{ secrets.STATS_GITHUB_TOKEN }}
-          fail_on_error: true
-      - name: Publish refreshed cards
+      - name: Generate public stats
+        id: cards
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          for file in assets/{stats,languages,snake}.svg; do
-            grep -q '<svg' "$file"
-            if grep -qi 'something went wrong' "$file"; then exit 1; fi
+          python3 - <<'PYTHON'
+          import os, json, time, urllib.request, collections
+          from pathlib import Path
+          from html import escape
+          user = 'VFadhila97'
+          def get(path):
+              req = urllib.request.Request('https://api.github.com/' + path, headers={
+                  'Authorization': 'Bearer ' + os.environ['GH_TOKEN'],
+                  'User-Agent': 'VF97-telemetry'})
+              for attempt in range(3):
+                  try:
+                      with urllib.request.urlopen(req, timeout=20) as r:
+                          return json.load(r)
+                  except Exception:
+                      if attempt == 2:
+                          print('::error::GitHub API failed for ' + path)
+                          raise
+                      time.sleep(3)
+          def card(title, content):
+              return f'''<svg xmlns="http://www.w3.org/2000/svg" width="450" height="195" viewBox="0 0 450 195" font-family="Arial,sans-serif" font-size="14" fill="#EAECEF">
+              <rect x=".5" y=".5" width="449" height="194" fill="#141619" stroke="#2B3038"/>
+              <text x="24" y="35" font-size="18" font-weight="bold" fill="#F2C200">{title}</text>
+              {content}</svg>'''
+          profile = get('users/' + user)
+          repos = []
+          for page in range(1, 1 + (profile['public_repos'] + 99)//100):
+              repos += get(f'users/{user}/repos?type=owner&per_page=100&page={page}')
+          repos = [r for r in repos if not r['fork']]
+          langs = collections.Counter()
+          for r in repos:
+              langs.update(get('repos/' + r['full_name'] + '/languages'))
+          if not langs:
+              raise ValueError('No language data returned')
+          rows = [('Public repos (excl. forks)',len(repos)),
+                  ('Stars earned',sum(r['stargazers_count'] for r in repos)),
+                  ('Forks received',sum(r['forks_count'] for r in repos)),
+                  ('Followers',profile['followers']),('Languages',len(langs))]
+          lines = ''
+          for i,(name,value) in enumerate(rows):
+              lines += f'<g transform="translate(25 {66+i*25})"><rect y="-9" width="7" height="7" fill="#00C8FF"/><text x="19">{name}</text><text x="395" text-anchor="end" font-weight="bold">{value}</text></g>'
+          bars, x = '', 25
+          items = langs.most_common()
+          if len(items)>8:
+              items = items[:7]+[('Other', sum(n for _,n in items[7:]))]
+          for i,(name,n) in enumerate(items):
+              color = ['#00C8FF','#F2C200','#39D98A','#C4CAD1','#AE97FF','#FF855F','#55DDD2','#8998AD'][i]
+              f = n/sum(langs.values())
+              bars += f'<rect x="{x}" y="55" width="{400*f}" height="10" fill="{color}"/><g transform="translate({25+i%2*205} {91+i//2*26})"><rect y="-9" width="8" height="8" fill="{color}"/><text x="15" font-size="13">{escape(name[:15])} {f:.2%}</text></g>'
+              x += 400*f
+          Path('assets/stats.svg').write_text(card('SYS // STATS',lines))
+          Path('assets/languages.svg').write_text(card('CODE // LANGUAGES',bars))
+          PYTHON
+      - name: Publish refreshed cards
+        env:
+          CARDS: ${{ steps.cards.outcome }}
+        run: |
+          files=(assets/snake.svg)
+          if [[ "$CARDS" == success ]]; then
+            files+=(assets/stats.svg assets/languages.svg)
+          fi
+          for file in "${files[@]}"; do
+            grep -q '<svg' "$file" || { echo "::error::Invalid SVG $file"; exit 1; }
           done
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add assets/{stats,languages,snake}.svg
-          git diff --cached --quiet && exit 0
-          git commit -m 'Refresh VF-97 telemetry'
-          git push
+          git add -- "${files[@]}"
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh VF-97 telemetry'
+            git push
+          fi
+          if [[ "$CARDS" != success ]]; then
+            echo "::error::Check Generate public stats"
+            exit 1
+          fi
