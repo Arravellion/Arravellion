@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="228" viewBox="0 0 1060 228" role="img" aria-labelledby="title">
+<title id="title">VFadhila97 // OPERATOR PROFILE — Varrel Fadhila</title>
+<defs>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#2B3038"/></pattern>
+ <pattern id="haz" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M-4 16 12 0M12 16 28 0" stroke="#F2C200" stroke-width="6"/></pattern>
+ <path id="plate" d="M2 26 26 2H1058V202L1034 226H2Z"/>
+ <style>
+ text{font-family:'Liberation Mono',Consolas,monospace}
+ @media(prefers-reduced-motion:no-preference){
+ #cursor{animation:blink 1.1s steps(2,end) infinite}
+ #scan{animation:sweep 6s linear infinite}
+ #ring{animation:orbit 28s linear infinite}
+ }
+ @keyframes blink{50%{opacity:0}}
+ @keyframes sweep{0%,100%{opacity:0}10%,90%{opacity:.65}from{transform:translateY(15px)}to{transform:translateY(211px)}}
+ @keyframes orbit{to{transform:rotate(360deg)}}
+ </style>
+</defs>
+<use href="#plate" fill="#141619" stroke="#2B3038" stroke-width="3"/>
+<path d="M836 4H1056V201L1033 224H776V64Z" fill="#0B0C0E"/>
+<path d="M836 4H1056V201L1033 224H776V64Z" fill="url(#grid)" stroke="#2B3038" stroke-width="2"/>
+<path d="M1 58V25L25 1H230M776 86V64L836 4" fill="none" stroke="#F2C200" stroke-width="4"/>
+<path fill="url(#haz)" d="M42 33h88v14H42zM933 210h98v10h-98z"/>
+<g font-size="16" letter-spacing="2" fill="#C4CAD1">
+ <text x="150" y="46">PRTS / SYS.97</text>
+ <text x="678" y="46" fill="#39D98A">ONLINE</text>
+ <path fill="#39D98A" d="M657 35h10v10h-10z"/>
+ <text x="42" y="196">CLASS // FRONTEND</text>
+ <text x="418" y="196" fill="#00C8FF">UNILA / INFORMATION SYSTEMS</text>
+</g>
+<text x="40" y="111" fill="#F2C200" font-weight="bold" font-size="37" textLength="665" lengthAdjust="spacingAndGlyphs">VFadhila97 // OPERATOR PROFILE</text>
+<path id="cursor" fill="#F2C200" d="M718 82h16v34h-16z"/>
+<text x="43" y="148" fill="#EAECEF" font-size="21" letter-spacing="4">VARREL FADHILA</text>
+<path d="M42 166H745M339 142H745" stroke="#2B3038" stroke-width="2"/>
+<g transform="translate(919 112)" fill="none">
+ <g stroke="#C4CAD1"><circle r="90" stroke-dasharray="1 7"/><circle r="78" stroke-dasharray="90 12 9 11.52"/></g>
+ <circle id="ring" r="84" stroke="#00C8FF" stroke-width="4" stroke-dasharray="56 9 8 191"/>
+ <path stroke="#00C8FF" d="M-119 0H119M0-105V105M-52-52 52 52M52-52-52 52"/>
+ <path fill="#F2C200" d="M0-95Q9-12 76 0Q9 12 0 95Q-9 12-76 0Q-9-12 0-95ZM0-31-14 0 0 31 14 0Z" fill-rule="evenodd"/>
+ <path fill="#00C8FF" d="M-5-5H5V5H-5Z"/>
+</g>
+<path id="scan" d="M32 0H1030" stroke="#00C8FF" opacity="0"/>
+</svg>
