@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Misi aktif · Profil GitHub VF-97](https://img.shields.io/badge/MISSION-PROFIL_GITHUB_VF--97-F2C200?style=flat-square&labelColor=141619)](https://github.com/Arravellion/Arravellion)
+[![Misi aktif · Profil GitHub ARV](https://img.shields.io/badge/MISSION-PROFIL_GITHUB_VF--97-F2C200?style=flat-square&labelColor=141619)](https://github.com/Arravellion/Arravellion)
 [![Status workflow profil](https://img.shields.io/github/actions/workflow/status/Arravellion/Arravellion/profile.yml?style=flat-square&label=SYS&labelColor=141619&color=00C8FF)](https://github.com/Arravellion/Arravellion/actions/workflows/profile.yml)
 [![Pengikut GitHub](https://img.shields.io/github/followers/Arravellion?style=flat-square&label=FOLLOWERS&labelColor=141619&color=00C8FF)](https://github.com/Arravellion?tab=followers)
 
