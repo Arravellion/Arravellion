@@ -23,7 +23,7 @@ jobs:
       - name: Contribution grid
         uses: Platane/snk@v3
         with:
-          github_user_name: VFadhila97
+          github_user_name: ${{ github.repository_owner }}
           outputs: |
             assets/snake.svg?color_snake=#F2C200&color_dots=#2B3038,#17617A,#00C8FF,#91DCEB,#F2C200
       - name: Generate public stats
@@ -36,11 +36,11 @@ jobs:
           import os, json, time, urllib.request, collections
           from pathlib import Path
           from html import escape
-          user = 'VFadhila97'
+          user = os.environ["GITHUB_REPOSITORY_OWNER"]
           def get(path):
               req = urllib.request.Request('https://api.github.com/' + path, headers={
                   'Authorization': 'Bearer ' + os.environ['GH_TOKEN'],
-                  'User-Agent': 'VF97-telemetry'})
+                  'User-Agent': 'Arravellion-telemetry'})
               for attempt in range(3):
                   try:
                       with urllib.request.urlopen(req, timeout=20) as r:
@@ -99,7 +99,7 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add -- "${files[@]}"
           if ! git diff --cached --quiet; then
-            git commit -m 'Refresh VF-97 telemetry'
+            git commit -m 'Refresh ARV telemetry'
             git push
           fi
           if [[ "$CARDS" != success ]]; then
