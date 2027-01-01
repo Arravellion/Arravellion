@@ -1,4 +1,4 @@
-name: VF-97 telemetry
+name: ARV telemetry
 on:
   workflow_dispatch:
   schedule:
@@ -11,7 +11,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: vf97-profile
+  group: arv-profile
   cancel-in-progress: false
 
 jobs:
