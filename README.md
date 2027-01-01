@@ -8,6 +8,8 @@
 
 </div>
 
+![Avrellixon · @Arravellion · Frontend Developer · Universitas Lampung · Information Systems · Web & Desktop Applications](assets/operator-id.svg)
+
 <details>
 <summary><strong>PRTS //</strong> <code>01 · TECH STACK</code></summary>
 
@@ -39,6 +41,8 @@
   <br>
   <a href="https://github.com/Arravellion?tab=overview"><img width="495" src="https://streak-stats.demolab.com/?user=Arravellion&amp;background=141619&amp;border=2B3038&amp;hide_border=false&amp;border_radius=0&amp;ring=F2C200&amp;fire=F2C200&amp;currStreakNum=EAECEF&amp;sideNums=EAECEF&amp;currStreakLabel=F2C200&amp;sideLabels=00C8FF&amp;dates=C4CAD1&amp;stroke=2B3038" alt="Kontribusi total, streak saat ini, dan rekor streak"></a>
 </p>
+
+[![GitHub · 30 hari terakhir, hari teraktif, dan total tahun berjalan](assets/activity.svg)](https://github.com/Arravellion?tab=overview#js-contribution-activity)
 
 ### `04 //` Contribution grid
 

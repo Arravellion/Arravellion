@@ -5,7 +5,7 @@ on:
     - cron: '17 17 * * *'
   push:
     branches: [main]
-    paths: [README.md, .github/workflows/profile.yml, assets/operator.svg]
+    paths: [README.md, .github/workflows/profile.yml, assets/operator.svg, assets/operator-id.svg, scripts/activity.py]
 
 permissions:
   contents: write
@@ -84,13 +84,23 @@ jobs:
           Path('assets/stats.svg').write_text(card('SYS // STATS',lines))
           Path('assets/languages.svg').write_text(card('CODE // LANGUAGES',bars))
           PYTHON
+      - name: Generate 30-day activity
+        id: activity
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/activity.py
       - name: Publish refreshed cards
         env:
+          ACTIVITY: ${{ steps.activity.outcome }}
           CARDS: ${{ steps.cards.outcome }}
         run: |
           files=(assets/snake.svg)
           if [[ "$CARDS" == success ]]; then
             files+=(assets/stats.svg assets/languages.svg)
+          fi
+          if [[ "$ACTIVITY" == success ]]; then
+            files+=(assets/activity.svg)
           fi
           for file in "${files[@]}"; do
             grep -q '<svg' "$file" || { echo "::error::Invalid SVG $file"; exit 1; }
@@ -101,6 +111,10 @@ jobs:
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh ARV telemetry'
             git push
+          fi
+          if [[ "$ACTIVITY" != success ]]; then
+            echo "::error::Check Generate 30-day activity"
+            exit 1
           fi
           if [[ "$CARDS" != success ]]; then
             echo "::error::Check Generate public stats"

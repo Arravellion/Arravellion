@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 258" width="1060" height="258" role="img" aria-labelledby="title">
+<title id="title">Avrellixon · @Arravellion · ARV-01 · Frontend Developer · Universitas Lampung · Information Systems · Web &amp; Desktop Applications</title>
+<defs>
+ <pattern id="stripes" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M-3 3L3 -3M0 12L12 0M9 15L15 9" stroke="#F2C200" stroke-width="5"/></pattern>
+ <pattern id="code" width="53" height="52" patternUnits="userSpaceOnUse"><path fill="#C4CAD1" d="M0 0h2v52H0zM5 0h5v52H5zM13 0h1v52h-1zM18 0h3v52h-3zM24 0h7v52h-7zM35 0h1v52h-1zM39 0h2v52h-2zM44 0h5v52h-5z"/></pattern>
+ <style>text{font-family:'Liberation Mono',Consolas,monospace;fill:#EAECEF;font-size:21px}.label{font-size:16px;letter-spacing:2px;fill:#00C8FF}.gold{fill:#F2C200}@media(prefers-reduced-motion:no-preference){#scan{animation:read 4s ease-in-out infinite alternate}}@keyframes read{to{transform:translateY(46px)}}</style>
+</defs>
+<path fill="#141619" stroke="#303640" stroke-width="2" d="M1 1H1036L1059 24V257H1Z"/>
+<path fill="#0B0C0E" d="M2 2H214V256H2Z"/>
+<path fill="url(#stripes)" d="M2 2H214V12H2Z"/>
+<g transform="translate(108 112)">
+ <path stroke="#333C44" fill="none" d="M0 -79L69 -40V40L0 79L-69 40V-40ZM-90 0H90M0 -90V90"/>
+ <circle r="56" fill="none" stroke="#00C8FF" stroke-dasharray="2 7"/>
+ <path fill="#F2C200" d="M-59 40L-9 -48H11L-38 40ZM-22 40L-11 21H19L4 -5L15 -25L53 40Z"/>
+</g>
+<text x="108" y="234" text-anchor="middle" class="gold" style="letter-spacing:4px;font-weight:bold">ARV-01</text>
+<text class="label" x="244" y="41">OPERATOR ID</text>
+<text x="243" y="87" style="font-size:36px;font-weight:bold">Avrellixon</text>
+<text class="gold" x="244" y="119">@Arravellion</text>
+<text class="label" x="244" y="180">CLASS</text>
+<text x="244" y="216">Frontend Developer</text>
+<path stroke="#343A43" d="M244 144H1026M511 28V121M511 168V231"/>
+<text class="label" x="542" y="41">AFFILIATION</text>
+<text x="542" y="80">Universitas Lampung</text>
+<text x="542" y="115">Information Systems</text>
+<text class="label" x="542" y="180">SPECIALIZATION</text>
+<text x="542" y="216">Web &amp; Desktop Applications</text>
+<rect x="854" y="38" width="171" height="50" fill="url(#code)"/>
+<path id="scan" stroke="#00C8FF" stroke-width="3" d="M848 40H1031"/>
+<rect x="862" y="104" width="10" height="10" fill="#39D98A"/>
+<text x="887" y="115" style="letter-spacing:3px;font-size:16px">ACTIVE</text>
+</svg>
